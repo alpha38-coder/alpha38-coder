@@ -1,4 +1,10 @@
-## Hi there 👋
+# Hi there 👋
+
+### 🎓 My Learning Path
+
+*   **Current Goal:** Completing the [JavaScript Algorithms and Data Structures](https://www.freecodecamp.org) certification.
+*   **Mastering:** 🐍 **Python** for automation and basic logic.
+*   **Exploring:** 💻 **Responsive Web Design** (HTML/CSS).
 
 <!--
 **alpha38-coder/alpha38-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
